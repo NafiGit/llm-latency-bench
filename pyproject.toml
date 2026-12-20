@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "llm-latency-bench"
+version = "0.1.0"
+description = "Measure TTFT, TPOT, total latency and prompt-cache effects on any OpenAI-compatible streaming endpoint"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+llm-latency = "llm_latency.cli:main"
+
+[tool.setuptools]
+packages = ["llm_latency"]
